@@ -7,7 +7,7 @@ Die Raketen aus Mochiboiuwus Kerbal-Space-Program-Let's-Play auf YouTube.
 
 | Ordner | Speicherstand | Raketen |
 |---|---|---|
-| `Staffel 1 (OKB-4)` | OKB-4 (Staffel 1) | R-7, R-7-Sputnik (Sputnik 1), Sputnik-2 (R-7), Sputnik-2 (nur Satellit), R-7-1 (Sojus) |
+| `Staffel 1 (OKB-4)` | OKB-4 (Staffel 1) | R-7 (für Sputnik 1 die Sojus abnehmen und einen Sputnik draufsetzen), Sputnik-2 (R-7), Sputnik-2 (nur Satellit), R-7-1 (Sojus) |
 
 ## Benötigte Mods / Required mods
 
