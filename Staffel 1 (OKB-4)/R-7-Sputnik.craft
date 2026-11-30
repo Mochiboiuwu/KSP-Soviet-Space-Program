@@ -2,9 +2,9 @@ ship = R-7-Sputnik
 version = 1.12.5
 description = 
 type = VAB
-size = 6.07770824,29.3031921,6.07770967
+size = 6.07770824,29.3031921,6.07771063
 steamPublishedFileId = 0
-persistentId = 287653144
+persistentId = 3635850499
 rot = 0,0,0,0
 missionFlag = PlusFlags/Flags/Roscosmos
 vesselType = Debris
@@ -17,11 +17,11 @@ PART
 	part = ps1.avionics.s00.1_4288747924
 	partName = Part
 	persistentId = 1667848043
-	pos = -0.223381922,28.2461109,0.704562008
+	pos = -0.151634157,26.1889019,0.53749305
 	attPos = 0,0,0
-	attPos0 = -0.223381922,28.2461109,0.704562008
-	rot = 0,0,0,1
-	attRot = 0,0,0,1
+	attPos0 = -0.151634157,26.1889019,0.53749305
+	rot = 1,0,0,0
+	attRot = 0.99999994,0,0,0
 	attRot0 = 0,0,0,1
 	mir = 1,1,1
 	symMethod = Radial
@@ -39,8 +39,8 @@ PART
 	modMass = 0
 	modSize = 0,0,0
 	link = tantares.v2.decoupler.s1.1_4294080842
-	attN = bottom,tantares.v2.decoupler.s1.1_4294080842_0|-0.15625|0_0|-1|0_0|-0.15625|0_0|-1|0
-	attN = top,Null_0_0|0.15625|0_0|1|0_0|0.15625|0_0|1|0
+	attN = bottom,Null_0_0|-0.15625|0_0|-1|0_0|-0.15625|0_0|-1|0
+	attN = top,tantares.v2.decoupler.s1.1_4294080842_0|0.15625|0_0|1|0_0|0.15625|0_0|1|0
 	EVENTS
 	{
 	}
@@ -189,7 +189,7 @@ PART
 		name = ModuleJettison
 		isEnabled = True
 		activejettisonName = fairing1
-		isJettisoned = False
+		isJettisoned = True
 		shroudHideOverride = False
 		stagingEnabled = True
 		EVENTS
@@ -935,13 +935,13 @@ PART
 {
 	part = tantares.v2.decoupler.s1.1_4294080842
 	partName = Part
-	persistentId = 3967886515
-	pos = -0.223381922,28.0148602,0.704562008
+	persistentId = 3110411575
+	pos = -0.151634157,25.9576511,0.53749305
 	attPos = 0,0,0
-	attPos0 = 0,-0.231250763,0
+	attPos0 = 0,0.231250763,0
 	rot = 0,0,0,1
 	attRot = 0,0,0,1
-	attRot0 = 0,0,0,1
+	attRot0 = -1,0,0,0
 	mir = 1,1,1
 	symMethod = Radial
 	autostrutMode = Off
@@ -950,7 +950,7 @@ PART
 	resPri = 0
 	dstg = 1
 	sidx = 0
-	sqor = 6
+	sqor = 0
 	sepI = 0
 	attm = 0
 	sameVesselCollision = False
@@ -1065,8 +1065,8 @@ PART
 {
 	part = tantares.lv.r7.s3.soyuz.adapter_4294079266
 	partName = Part
-	persistentId = 1809378440
-	pos = -0.223381922,27.5373592,0.704562008
+	persistentId = 3168069808
+	pos = -0.151634157,25.4801502,0.53749305
 	attPos = 0,0,0
 	attPos0 = 0,-0.477500916,0
 	rot = 0,0,0,1
@@ -1080,7 +1080,7 @@ PART
 	resPri = 0
 	dstg = 2
 	sidx = 0
-	sqor = 7
+	sqor = 1
 	sepI = 0
 	attm = 0
 	sameVesselCollision = False
@@ -1273,8 +1273,8 @@ PART
 {
 	part = tantares.lv.r7.tank.s2T_4293798500
 	partName = Part
-	persistentId = 3164780006
-	pos = -0.223381922,25.3348598,0.704562008
+	persistentId = 3029484192
+	pos = -0.151634157,23.2776508,0.53749305
 	attPos = 0,0,0
 	attPos0 = 0,-2.20249939,0
 	rot = 0,0,0,1
@@ -1436,8 +1436,8 @@ PART
 {
 	part = tantares.lv.engine.s1p5.3_4293795726
 	partName = Part
-	persistentId = 299323396
-	pos = -0.223381922,22.9098606,0.704562008
+	persistentId = 3179427757
+	pos = -0.151634157,20.8526516,0.53749305
 	attPos = 0,0,0
 	attPos0 = 0,-2.42499924,0
 	rot = 0,0,0,1
@@ -1451,7 +1451,7 @@ PART
 	resPri = 0
 	dstg = 2
 	sidx = 0
-	sqor = 9
+	sqor = 3
 	sepI = 0
 	attm = 0
 	sameVesselCollision = False
@@ -1745,7 +1745,7 @@ PART
 	part = tantares.lv.r7.s3.interstage_4293795112
 	partName = Part
 	persistentId = 3361672412
-	pos = -0.223381922,21.7848606,0.704562008
+	pos = -0.151634157,19.7276516,0.53749305
 	attPos = 0,0,0
 	attPos0 = 0,-1.125,0
 	rot = 0,0,0,1
@@ -1759,7 +1759,7 @@ PART
 	resPri = 0
 	dstg = 2
 	sidx = 0
-	sqor = 8
+	sqor = 2
 	sepI = 2
 	attm = 0
 	sameVesselCollision = False
@@ -1903,7 +1903,7 @@ PART
 	part = tantares.lv.r7.tank.s2T_4293792114
 	partName = Part
 	persistentId = 303697512
-	pos = -0.223381922,19.5868626,0.704562008
+	pos = -0.151634157,17.5296535,0.53749305
 	attPos = 0,0,0
 	attPos0 = 0,-2.19799805,0
 	rot = 0,0,0,1
@@ -2066,7 +2066,7 @@ PART
 	part = tantares.lv.fuel.tank.s1p5.2_4293760980
 	partName = Part
 	persistentId = 3303016442
-	pos = -0.223381922,16.7868633,0.704562008
+	pos = -0.151634157,14.7296543,0.53749305
 	attPos = 0,0,0
 	attPos0 = 0,-2.79999924,0
 	rot = 0,0,0,1
@@ -2163,7 +2163,7 @@ PART
 	part = tantares.lv.fuel.tank.s1p5.3_4293778290
 	partName = Part
 	persistentId = 192178743
-	pos = -0.223381922,13.7868633,0.704562008
+	pos = -0.151634157,11.7296543,0.53749305
 	attPos = 0,0,0
 	attPos0 = 0,-3,0
 	rot = 0,0,0,1
@@ -2268,7 +2268,7 @@ PART
 	part = tantares.lv.fuel.tank.s1p5.3_4293791078
 	partName = Part
 	persistentId = 4240770666
-	pos = -0.223381922,9.78686333,0.704562008
+	pos = -0.151634157,7.72965431,0.53749305
 	attPos = 0,0,0
 	attPos0 = 0,-4,0
 	rot = 0,0,0,1
@@ -2365,7 +2365,7 @@ PART
 	part = tantares.lv.r7.tank.s2M.short_4293782330
 	partName = Part
 	persistentId = 4012274954
-	pos = -0.223381922,7.18886375,0.704562008
+	pos = -0.151634157,5.13165474,0.53749305
 	attPos = 0,0,0
 	attPos0 = 0,-2.59799957,0
 	rot = 0,0,0,1
@@ -2511,7 +2511,7 @@ PART
 	part = tantares.lv.r7.s3.engine.mount_4293775798
 	partName = Part
 	persistentId = 362702899
-	pos = -0.223381922,6.38186264,0.704562008
+	pos = -0.151634157,4.32465363,0.53749305
 	attPos = 0,0,0
 	attPos0 = 0,-0.807001114,0
 	rot = 0,0,0,1
@@ -2687,7 +2687,7 @@ PART
 	part = tantares.lv.engine.s1.1_4293783306
 	partName = Part
 	persistentId = 3538584261
-	pos = -0.223381922,4.44686317,0.704562008
+	pos = -0.151634157,2.38965416,0.53749305
 	attPos = 0,0,0
 	attPos0 = 0,-1.93499947,0
 	rot = 0,0,0,1
@@ -2701,7 +2701,7 @@ PART
 	resPri = 0
 	dstg = 2
 	sidx = 0
-	sqor = 12
+	sqor = 6
 	sepI = 2
 	attm = 0
 	sameVesselCollision = False
@@ -2972,7 +2972,7 @@ PART
 	part = radialDecoupler_4293770738
 	partName = Part
 	persistentId = 3955112143
-	pos = -0.223381847,13.4773197,-0.218564212
+	pos = -0.151634082,11.4201107,-0.385633171
 	attPos = 0,0,0
 	attPos0 = 7.4505806E-08,-0.30954361,-0.923126221
 	rot = 0,0.707106829,0,-0.707106829
@@ -2986,7 +2986,7 @@ PART
 	resPri = 0
 	dstg = 3
 	sidx = 0
-	sqor = 10
+	sqor = 4
 	sepI = 4
 	attm = 1
 	sameVesselCollision = False
@@ -3134,7 +3134,7 @@ PART
 	part = tantares.lv.booster.fuel.tank.s1p5.1_4293769626
 	partName = Part
 	persistentId = 337535627
-	pos = -0.223381728,10.8773193,-1.01856565
+	pos = -0.151633963,8.82011032,-1.18563485
 	attPos = 0.0762361288,-2.54862022,2.38418579E-07
 	attPos0 = -0.876236439,-0.0513801575,-2.38418579E-07
 	rot = -0.0292301103,2.38418579E-07,-8.38190317E-09,-0.999572754
@@ -3234,7 +3234,7 @@ PART
 	part = tantares.lv.fuel.tank.s1p5.1_4293768340
 	partName = Part
 	persistentId = 3143777995
-	pos = -0.223381624,6.38500977,-1.28152418
+	pos = -0.151633859,4.32780075,-1.44859338
 	attPos = 0,0,0
 	attPos0 = -2.98023295E-08,-4.49999905,-1.49011626E-07
 	rot = 0.020668827,-0.706804693,-0.0206688046,0.706804693
@@ -3334,7 +3334,7 @@ PART
 	part = tantares.lv.engine.s1p5.2_4293766186
 	partName = Part
 	persistentId = 3223480702
-	pos = -0.22338149,5.01235962,-1.36187267
+	pos = -0.151633725,2.9551506,-1.52894187
 	attPos = 0,0,0
 	attPos0 = -1.97750325E-07,-1.37499952,-1.52560915E-08
 	rot = 0.0292301252,0,1.58324838E-08,0.999572873
@@ -3348,7 +3348,7 @@ PART
 	resPri = 0
 	dstg = 4
 	sidx = 1
-	sqor = 12
+	sqor = 6
 	sepI = 4
 	attm = 0
 	sameVesselCollision = False
@@ -3619,7 +3619,7 @@ PART
 	part = radialDecoupler_4293770470
 	partName = Part
 	persistentId = 2465358978
-	pos = -1.14650798,13.4773197,0.704561889
+	pos = -1.0747602,11.4201107,0.537492931
 	attPos = 0,0,0
 	attPos0 = -0.923126161,-0.30954361,-1.1920929E-07
 	rot = 0,0,0,-1
@@ -3633,7 +3633,7 @@ PART
 	resPri = 0
 	dstg = 3
 	sidx = 0
-	sqor = 10
+	sqor = 4
 	sepI = 4
 	attm = 1
 	sameVesselCollision = False
@@ -3781,7 +3781,7 @@ PART
 	part = tantares.lv.booster.fuel.tank.s1p5.1_4293768822
 	partName = Part
 	persistentId = 577484079
-	pos = -1.94650805,10.8773193,0.704561889
+	pos = -1.87476039,8.82011032,0.537492931
 	attPos = 0.0762364864,-2.54862022,2.38418579E-07
 	attPos0 = -0.876236498,-0.0513801575,-2.38418579E-07
 	rot = -0.0206688102,-0.706804514,0.0206687991,-0.706804812
@@ -3881,7 +3881,7 @@ PART
 	part = tantares.lv.fuel.tank.s1p5.1_4293768646
 	partName = Part
 	persistentId = 1872268361
-	pos = -2.2094667,6.38500977,0.70456177
+	pos = -2.13771892,4.32780075,0.537492812
 	attPos = 0,0,0
 	attPos0 = 1.30671793E-08,-4.49999905,-2.98023224E-08
 	rot = 1.21071935E-08,0,-0.0292301085,0.999572754
@@ -3981,7 +3981,7 @@ PART
 	part = tantares.lv.engine.s1p5.2_4293762184
 	partName = Part
 	persistentId = 3506939938
-	pos = -2.28981543,5.01235962,0.70456177
+	pos = -2.21806765,2.9551506,0.537492812
 	attPos = 0,0,0
 	attPos0 = -2.87157292E-07,-1.37499952,3.12937551E-08
 	rot = 0.0206688251,0.706804693,-0.0206688046,0.706804752
@@ -3995,7 +3995,7 @@ PART
 	resPri = 0
 	dstg = 4
 	sidx = 2
-	sqor = 12
+	sqor = 6
 	sepI = 4
 	attm = 0
 	sameVesselCollision = False
@@ -4266,7 +4266,7 @@ PART
 	part = radialDecoupler_4293770396
 	partName = Part
 	persistentId = 315074212
-	pos = -0.223381922,13.4773197,1.62768817
+	pos = -0.151634157,11.4201107,1.46061921
 	attPos = 0,0,0
 	attPos0 = 0,-0.30954361,0.923126101
 	rot = 0,-0.707106888,0,-0.707106769
@@ -4280,7 +4280,7 @@ PART
 	resPri = 0
 	dstg = 3
 	sidx = 0
-	sqor = 10
+	sqor = 4
 	sepI = 4
 	attm = 1
 	sameVesselCollision = False
@@ -4428,7 +4428,7 @@ PART
 	part = tantares.lv.booster.fuel.tank.s1p5.1_4293768778
 	partName = Part
 	persistentId = 745007993
-	pos = -0.223381624,10.8773193,2.42768955
+	pos = -0.151633859,8.82011032,2.26062083
 	attPos = 0.076236248,-2.54862022,2.38418579E-07
 	attPos0 = -0.876236558,-0.0513801575,-2.38418579E-07
 	rot = -5.58793545E-09,-0.999572754,0.0292301103,-1.78813934E-07
@@ -4528,7 +4528,7 @@ PART
 	part = tantares.lv.fuel.tank.s1p5.1_4293768420
 	partName = Part
 	persistentId = 3518709746
-	pos = -0.223381668,6.38500977,2.69064856
+	pos = -0.151633903,4.32780075,2.52357984
 	attPos = 0,0,0
 	attPos0 = -2.98023224E-08,-4.49999905,-6.25848713E-07
 	rot = -0.0206688065,0.706804693,-0.0206688251,0.706804693
@@ -4628,7 +4628,7 @@ PART
 	part = tantares.lv.engine.s1p5.2_4293763422
 	partName = Part
 	persistentId = 1972952473
-	pos = -0.223381683,5.01235962,2.77099657
+	pos = -0.151633918,2.9551506,2.60392785
 	attPos = 0,0,0
 	attPos0 = -4.14660732E-08,-1.375,-1.52846233E-08
 	rot = -5.58793545E-09,-0.999572873,0.0292301327,0
@@ -4642,7 +4642,7 @@ PART
 	resPri = 0
 	dstg = 4
 	sidx = 3
-	sqor = 12
+	sqor = 6
 	sepI = 4
 	attm = 0
 	sameVesselCollision = False
@@ -4913,7 +4913,7 @@ PART
 	part = radialDecoupler_4293770322
 	partName = Part
 	persistentId = 993838239
-	pos = 0.699744165,13.4773197,0.704562008
+	pos = 0.771491945,11.4201107,0.53749305
 	attPos = 0,0,0
 	attPos0 = 0.923126101,-0.30954361,0
 	rot = 0,-1,0,0
@@ -4927,7 +4927,7 @@ PART
 	resPri = 0
 	dstg = 3
 	sidx = 0
-	sqor = 10
+	sqor = 4
 	sepI = 4
 	attm = 1
 	sameVesselCollision = False
@@ -5075,7 +5075,7 @@ PART
 	part = tantares.lv.booster.fuel.tank.s1p5.1_4293768734
 	partName = Part
 	persistentId = 2790979721
-	pos = 1.4997443,10.8773193,0.704562008
+	pos = 1.57149196,8.82011032,0.53749305
 	attPos = 0.0762363672,-2.54862022,2.38418579E-07
 	attPos0 = -0.876236439,-0.0513801575,-2.38418579E-07
 	rot = 0.0206687991,-0.706804812,0.0206688102,0.706804514
@@ -5175,7 +5175,7 @@ PART
 	part = tantares.lv.fuel.tank.s1p5.1_4293768380
 	partName = Part
 	persistentId = 2525658152
-	pos = 1.76270294,6.38500977,0.704562128
+	pos = 1.83445072,4.32780075,0.537493169
 	attPos = 0,0,0
 	attPos0 = 1.30671793E-08,-4.49999905,-2.08616257E-07
 	rot = -0.0292301066,0.999572754,-1.39698386E-08,0
@@ -5275,10 +5275,10 @@ PART
 	part = tantares.lv.engine.s1p5.2_4293762832
 	partName = Part
 	persistentId = 553855382
-	pos = 1.84305155,5.01235962,0.704562128
+	pos = 1.91479921,2.9551506,0.537493169
 	attPos = 0,0,0
 	attPos0 = -1.71573461E-07,-1.37499952,3.49192923E-08
-	rot = 0.0206688102,-0.706804395,0.0206688344,0.706804931
+	rot = 0.0206688121,-0.706804395,0.0206688344,0.706804931
 	attRot = 9.55858503E-09,-0.707106531,1.01041433E-08,0.707107067
 	attRot0 = -1.19667902E-08,-0.707107067,1.32856819E-08,-0.707106531
 	mir = 1,1,1
@@ -5289,7 +5289,7 @@ PART
 	resPri = 0
 	dstg = 4
 	sidx = 4
-	sqor = 12
+	sqor = 6
 	sepI = 4
 	attm = 0
 	sameVesselCollision = False
@@ -5560,7 +5560,7 @@ PART
 	part = launchClamp1_4293757100
 	partName = Part
 	persistentId = 1653126067
-	pos = -1.43808365,11.4279346,-0.510139644
+	pos = -1.36633587,9.37072563,-0.677208602
 	attPos = 0,0,0
 	attPos0 = -1.21470177,-2.35892868,-1.21470165
 	rot = 0,-0.382683456,0,-0.923879564
@@ -5574,7 +5574,7 @@ PART
 	resPri = 0
 	dstg = 2
 	sidx = 0
-	sqor = 11
+	sqor = 5
 	sepI = 5
 	attm = 1
 	sameVesselCollision = False
@@ -5683,8 +5683,8 @@ PART
 	{
 		name = ModuleRestockLaunchClamp
 		isEnabled = True
-		scaleFactor = 6.04404259
-		height = 12.0880852
+		scaleFactor = 5.01543808
+		height = 10.0308762
 		stagingEnabled = True
 		towerRot = 2.01920294E-08,0.382683516,-8.36381453E-09,-0.923879564
 		EVENTS
@@ -5746,7 +5746,7 @@ PART
 	part = launchClamp1_4293753992
 	partName = Part
 	persistentId = 4201972940
-	pos = -1.43808353,11.4279346,1.9192636
+	pos = -1.36633587,9.37072563,1.75219464
 	attPos = 0,0,0
 	attPos0 = -1.21470165,-2.35892868,1.21470153
 	rot = 0,-0.923879564,0,-0.382683426
@@ -5760,7 +5760,7 @@ PART
 	resPri = 0
 	dstg = 2
 	sidx = 0
-	sqor = 11
+	sqor = 5
 	sepI = 5
 	attm = 1
 	sameVesselCollision = False
@@ -5869,8 +5869,8 @@ PART
 	{
 		name = ModuleRestockLaunchClamp
 		isEnabled = True
-		scaleFactor = 6.04404259
-		height = 12.0880852
+		scaleFactor = 5.01543808
+		height = 10.0308762
 		stagingEnabled = True
 		towerRot = 8.36381009E-09,0.923879564,-2.01920294E-08,-0.382683367
 		EVENTS
@@ -5928,7 +5928,7 @@ PART
 	part = launchClamp1_4293753838
 	partName = Part
 	persistentId = 4228685159
-	pos = 0.991319954,11.4279346,1.9192636
+	pos = 1.06306767,9.37072563,1.75219464
 	attPos = 0,0,0
 	attPos0 = 1.21470189,-2.35892868,1.21470153
 	rot = 0,-0.923879564,0,0.382683486
@@ -5942,7 +5942,7 @@ PART
 	resPri = 0
 	dstg = 2
 	sidx = 0
-	sqor = 11
+	sqor = 5
 	sepI = 5
 	attm = 1
 	sameVesselCollision = False
@@ -6051,8 +6051,8 @@ PART
 	{
 		name = ModuleRestockLaunchClamp
 		isEnabled = True
-		scaleFactor = 6.04404259
-		height = 12.0880852
+		scaleFactor = 5.01543808
+		height = 10.0308762
 		stagingEnabled = True
 		towerRot = -8.36381542E-09,0.923879564,-2.01920294E-08,0.382683545
 		EVENTS
@@ -6110,7 +6110,7 @@ PART
 	part = launchClamp1_4293753684
 	partName = Part
 	persistentId = 3496126040
-	pos = 0.991319597,11.4279346,-0.510139763
+	pos = 1.06306744,9.37072563,-0.677208722
 	attPos = 0,0,0
 	attPos0 = 1.21470153,-2.35892868,-1.21470177
 	rot = 0,-0.382683426,0,0.923879564
@@ -6124,7 +6124,7 @@ PART
 	resPri = 0
 	dstg = 2
 	sidx = 0
-	sqor = 11
+	sqor = 5
 	sepI = 5
 	attm = 1
 	sameVesselCollision = False
@@ -6233,8 +6233,8 @@ PART
 	{
 		name = ModuleRestockLaunchClamp
 		isEnabled = True
-		scaleFactor = 6.04404259
-		height = 12.0880852
+		scaleFactor = 5.01543808
+		height = 10.0308762
 		stagingEnabled = True
 		towerRot = -2.01920294E-08,0.382683367,-8.36381009E-09,0.923879564
 		EVENTS
