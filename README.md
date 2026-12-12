@@ -7,7 +7,7 @@ Die Raketen aus Mochiboiuwus Kerbal-Space-Program-Let's-Play auf YouTube.
 
 | Ordner | Speicherstand | Raketen |
 |---|---|---|
-| `Staffel 1 (OKB-4)` | OKB-4 (Staffel 1) | R-7 (für Sputnik 1 die Sojus abnehmen und einen Sputnik draufsetzen), Sputnik-2 (R-7), Sputnik-2 (nur Satellit), R-7-1 (Sojus), Luna-1-3 (R-7-1), Luna-1-3 (nur Sonde), Luna 3S (R-7), Luna 3 (nur Sonde), Luna 3S2 (R-7), Proton K/D, Luna-17 (Lander), Луноход-1 / Lunochod-1 (nur Rover) |
+| `Staffel 1 (OKB-4)` | OKB-4 (Staffel 1) | R-7 (für Sputnik 1 die Sojus abnehmen und einen Sputnik draufsetzen), Sputnik-2 (R-7), Sputnik-2 (nur Satellit), R-7-1 (Sojus), Luna-1-3 (R-7-1), Luna-1-3 (nur Sonde), Luna 3S (R-7), Luna 3 (nur Sonde), Luna 3S2 (R-7), Proton K/D, Luna-17 (Lander), Луноход-1 / Lunochod-1 (nur Rover), Proton K/Dm (mit Mintera-1), Mintera-1 (Orbiter + Lander), Mintera-1O (nur Orbiter), Mintera-1L (nur Lander) |
 
 ## Benötigte Mods / Required mods
 
